@@ -1,0 +1,45 @@
+*{
+  padding: 0;margin: 0;
+}
+.product-container{
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+.card{
+  box-shadow: 0 0 50px black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 10px;
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  margin: 30px;
+}
+.card img{
+  height: 150px;
+}
+.card button{
+  padding: 10px;
+  width: 50%;
+  border-radius: 10px;
+  border: none;
+  background-color: orange;
+  margin-bottom: 5px;
+  font-weight: bolder;
+  transition: all 0.8s;
+}
+.card button:hover{
+  background-color: black;
+  color: orange;
+  font-weight: bolder;
+  
+}
+.card p{
+  margin: 8px;
+}

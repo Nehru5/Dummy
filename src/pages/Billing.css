@@ -1,0 +1,78 @@
+*{
+  padding: 0;margin: 0;
+}
+
+.billing-container{
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  gap: 20px;
+}
+.summary{
+  box-shadow: 0 0 10px black;
+  padding: 10px;
+  border-radius: 20px;
+  height: 350px;
+}
+
+.form-data{
+  box-shadow: 0 0 10px black;
+  padding: 10px;
+  border-radius: 20px;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+}
+
+.form-data input, textarea{
+  padding: 8px;
+  border-radius: 9px;
+  border: 1px solid black;
+  margin: 6px;
+  box-shadow: 0 0 5px black;
+}
+
+.form-data button{
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  background-color: orange;
+  margin-bottom: 5px;
+  font-weight: bolder;
+  transition: all 0.3s;
+}
+
+.form-data button:hover{
+  background-color: black;
+  color: orange;
+  font-weight: bolder;
+  
+}
+
+.form-data p{
+  margin: 8px;
+}
+
+.quantity{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 20px;
+}
+
+.quantity button{
+  background-color: orange;
+  font-weight: bolder;
+  border: none;
+  width: 30%;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.quantity button:active{
+  background-color: green;
+}

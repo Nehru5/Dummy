@@ -1,0 +1,311 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Nike Running Shoes",
+      "price": 2999,
+      "category": "Shoes",
+      "img": "https://www.tracerindia.com/cdn/shop/files/01_db3c7d34-4ecb-4ff3-86dd-e70ad450c9c9.jpg?v=1696677646",
+      "description": "Carlington Resin Analog-Digital Sports Watch",
+      "rating": 4.5
+    },
+    {
+      "id": "2",
+      "name": "Carlington Resin Analog-Digital Sports Watch",
+      "price": 4599,
+      "category": "Watch",
+      "img": "https://images-cdn.ubuy.co.id/6942bff4899a23b5630eb4c7-swatch-chrono-42-unisex-watch-dress.jpg",
+      "description": "The Perfect Watch for Men&Boys-CT 9107 Series",
+      "rating": 4.2
+    },
+    {
+      "id": "3",
+      "name": "Noise Master Buds Max",
+      "price": 1999,
+      "category": "Headphone",
+      "img": "https://cpimg.tistatic.com/11730083/b/4/Spigen-Wireless-Headphone-SA-HP-P10.jpeg",
+      "description": "Adaptive ANC, LHDC 5.0, Immersive Spatial Audio,Upto 60H Playtime, Fast Pairing, Wear Detection(Onyx)",
+      "rating": 4.5
+    },
+    {
+      "id": "4",
+      "name": "Oppo F31 5G (Cloud Green)",
+      "price": 39999,
+      "category": "Mobile",
+      "img": "https://rukminim2.flixcart.com/image/480/640/xif0q/cases-covers/back-cover/6/g/h/boom-tp-fk-oppo-f31-5g-transparent-shieldtech-original-imahg6zyzdc95eqa.jpeg?q=90",
+      "description": "Performance That Powers Every Moment: Driven by the MediaTek Dimensity 6300 chipset and UFS 2.2 storage",
+      "rating": 4.5
+    },
+    {
+      "id": "5",
+      "name": "Boldfit Turf Bat",
+      "price": 1700,
+      "category": "cricket",
+      "img": "https://m.media-amazon.com/images/I/71H2qpON-XL._AC_UF894,1000_QL80_.jpg",
+      "description": "TENNIS BALL BAT - This cricket bat is designed to be used for tennis cricket ball, plastic ball ",
+      "rating": 4.5
+    },
+    {
+      "id": "6",
+      "name": "Asus Laptop",
+      "price": 34699,
+      "category": "Laptop",
+      "img": "https://www.asus.com/media/Odin/Websites/global/ProductLine/20200824120814.jpg",
+      "description": "ASUS Vivobook Go 14, AMD Ryzen 3 7320U",
+      "rating": 4.1
+    },
+    {
+      "id": "7",
+      "name": "Samsung curved display",
+      "price": 89990,
+      "category": "Smart Tv",
+      "img": "https://m.media-amazon.com/images/I/71epOkqT1hL._AC_UF1000,1000_QL80_.jpg",
+      "description": "Samsung 138 cm (55 inches) 4K Ultra HD Smart OLED TV",
+      "rating": 4.3
+    },
+    {
+      "id": "8",
+      "name": "Kurkure Chilli Chatka",
+      "price": 40,
+      "category": "snacks",
+      "img": "https://m.media-amazon.com/images/I/71znu5AldRL._AC_UF894,1000_QL80_.jpg",
+      "description": "Namkeen Chips",
+      "rating": 4.5
+    },
+    {
+      "id": "9",
+      "name": "Coco-Cola",
+      "price": 150,
+      "category": "drinks",
+      "img": "https://media.istockphoto.com/id/458464735/photo/coke.jpg?s=612x612&w=0&k=20&c=YbmiazMmY0DkWh_W8T0pBkOgai2k62hGF1TJn9EC5W0=",
+      "description": "Zero Sugar, Junk-Free Cola",
+      "rating": 4.5
+    },
+    {
+      "id": "10",
+      "name": "Arun Ice Creams",
+      "price": 220,
+      "category": "ice cream",
+      "img": "https://b.zmtcdn.com/data/dish_photos/b4e/e14c67eb023efe0d5eb60c47987efb4e.jpg",
+      "description": "Softee Ice Cream Mix Strawberry Flavour",
+      "rating": 4.5
+    },
+    {
+      "id": "11",
+      "name": "Iphone 17 Pro",
+      "price": 170000,
+      "category": "Mobile",
+      "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17pro-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25ja3doNjVzb1FWSTVwZWJJYThYTHlrNzQzbUlIR1RvazhDRHNOQlYvM3g2dFIwdkZSSnBZYjhOaHBpM2lkYTFBUEZHTmVoMWFVZloyU3lqdmZCOUFEeDF6K2N6UFd4K21VWHNnbWZBQ3hSanQ",
+      "description": "A fresh design with Liquid Glass. Beautiful, delightful",
+      "rating": 4.5
+    },
+    {
+      "id": "12",
+      "name": "PlayStation 5 Pro",
+      "price": 78999,
+      "category": "Gaming",
+      "img": "https://www.designinfo.in/wp-content/uploads/2024/11/ps5-pro-3-485x485.webp",
+      "description": "Sony Ps5 Gaming Console - Two Dualsense Wireless Controllers Bundle",
+      "rating": 4.5
+    },
+    {
+      "id": "13",
+      "name": "Vivo V24",
+      "price": 13000,
+      "category": "Mobile",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlYIeeS4GdRjyQIqq-zm-FOmaKp20ANYfkqA&s",
+      "description": "Sony Ps5 Gaming Console - Two Dualsense Wireless Controllers Bundle",
+      "rating": 4.7
+    }
+  ],
+  "orders": [
+    {
+      "id": "a62f",
+      "productId": "1",
+      "productName": "Nike Running Shoes",
+      "productImage": "https://www.tracerindia.com/cdn/shop/files/01_db3c7d34-4ecb-4ff3-86dd-e70ad450c9c9.jpg?v=1696677646",
+      "productRating": 4.5,
+      "productQuantity": 2,
+      "totalPrice": 5998,
+      "customer": {
+        "name": "Krishna",
+        "email": "Krishna@gmail.com",
+        "phone": "9880079324",
+        "address": "Bengaluru"
+      },
+      "date": "17/2/2026, 5:30:58 pm",
+      "status": "placed"
+    },
+    {
+      "id": "64e8",
+      "productId": "7",
+      "productName": "Samsung curved display",
+      "productImage": "https://m.media-amazon.com/images/I/71epOkqT1hL._AC_UF1000,1000_QL80_.jpg",
+      "productRating": 4.3,
+      "productQuantity": 2,
+      "totalPrice": 179980,
+      "customer": {
+        "name": "Raja",
+        "email": "nehruraja9485@gmail.com",
+        "phone": "09482947529",
+        "address": "Moodalpalya"
+      },
+      "date": "17/2/2026, 6:38:56 pm",
+      "status": "delivered"
+    },
+    {
+      "id": "35cd",
+      "productId": "5",
+      "productName": "Boldfit Turf Bat",
+      "productImage": "https://m.media-amazon.com/images/I/71H2qpON-XL._AC_UF894,1000_QL80_.jpg",
+      "productRating": 4.5,
+      "productQuantity": 2,
+      "totalPrice": 3400,
+      "customer": {
+        "name": "Nehru",
+        "email": "nehruraja9485@gmail.com",
+        "phone": "09482947529",
+        "address": "Chennai"
+      },
+      "date": "17/2/2026, 6:45:55 pm",
+      "status": "placed"
+    },
+    {
+      "id": "d676",
+      "productId": "13",
+      "productName": "Vivo V24",
+      "productImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlYIeeS4GdRjyQIqq-zm-FOmaKp20ANYfkqA&s",
+      "productRating": 4.7,
+      "productQuantity": 2,
+      "totalPrice": 26000,
+      "customer": {
+        "name": "Nehru",
+        "email": "nehruraja9485@gmail.com",
+        "phone": "09482947529",
+        "address": "Vijaynagar"
+      },
+      "date": "18/2/2026, 11:06:43 am",
+      "status": "placed"
+    },
+    {
+      "id": "dcd2",
+      "productId": "3",
+      "productName": "Noise Master Buds Max",
+      "productImage": "https://cpimg.tistatic.com/11730083/b/4/Spigen-Wireless-Headphone-SA-HP-P10.jpeg",
+      "productRating": 4.5,
+      "productQuantity": 1,
+      "totalPrice": 1999,
+      "customer": {
+        "name": "Nehru",
+        "email": "nehruraja9485@gmail.com",
+        "phone": "09482947529",
+        "address": "2nd cross Srinivas Nagar pattegarpalya bengaluru\nBalaji Presidency"
+      },
+      "date": "18/2/2026, 11:09:40 am",
+      "status": "placed"
+    },
+    {
+      "id": "ec95",
+      "productId": "10",
+      "productName": "Arun Ice Creams",
+      "productImage": "https://b.zmtcdn.com/data/dish_photos/b4e/e14c67eb023efe0d5eb60c47987efb4e.jpg",
+      "productRating": 4.5,
+      "productQuantity": 12,
+      "totalPrice": 2640,
+      "customer": {
+        "name": "Likhitha",
+        "email": "Likhitha@gmail.com",
+        "phone": "7887456522",
+        "address": "BTM"
+      },
+      "date": "19/2/2026, 11:35:32 am",
+      "status": "placed"
+    },
+    {
+      "id": "5a7a",
+      "productId": "12",
+      "productName": "PlayStation 5 Pro",
+      "productImage": "https://www.designinfo.in/wp-content/uploads/2024/11/ps5-pro-3-485x485.webp",
+      "productRating": 4.5,
+      "productQuantity": 1,
+      "totalPrice": 78999,
+      "customer": {
+        "name": "Namita",
+        "email": "Namita@gmail.com",
+        "phone": "6541365265",
+        "address": "Bengaluru"
+      },
+      "date": "27/2/2026, 11:29:13 am",
+      "status": "delivered"
+    },
+    {
+      "id": "08f1",
+      "productId": "10",
+      "productName": "Arun Ice Creams",
+      "productImage": "https://b.zmtcdn.com/data/dish_photos/b4e/e14c67eb023efe0d5eb60c47987efb4e.jpg",
+      "productRating": 4.5,
+      "productQuantity": 5,
+      "totalPrice": 1100,
+      "customer": {
+        "name": "Namita",
+        "email": "Namita@gmail.com",
+        "phone": "6541365265",
+        "address": "2nd cross Srinivas Nagar pattegarpalya bengaluru\nBalaji Presidency"
+      },
+      "date": "7/3/2026, 4:07:09 pm",
+      "status": "delivered"
+    },
+    {
+      "id": "3b25",
+      "productId": "9",
+      "productName": "Coco-Cola",
+      "productImage": "https://media.istockphoto.com/id/458464735/photo/coke.jpg?s=612x612&w=0&k=20&c=YbmiazMmY0DkWh_W8T0pBkOgai2k62hGF1TJn9EC5W0=",
+      "productRating": 4.5,
+      "productQuantity": 3,
+      "totalPrice": 450,
+      "customer": {
+        "name": "Srikanth",
+        "email": "Srikanth@gmail.com",
+        "phone": "9876543",
+        "address": "Bengaluru"
+      },
+      "date": "9/3/2026, 8:19:32 pm",
+      "status": "placed"
+    },
+    {
+      "id": "8322",
+      "productId": "12",
+      "productName": "PlayStation 5 Pro",
+      "productImage": "https://www.designinfo.in/wp-content/uploads/2024/11/ps5-pro-3-485x485.webp",
+      "productRating": 4.5,
+      "productQuantity": 13,
+      "totalPrice": 1026987,
+      "customer": {
+        "name": "Rama Lakshmi",
+        "email": "Rama@gmail.com",
+        "phone": "9876543234567",
+        "address": "AP"
+      },
+      "date": "12/3/2026, 1:43:35 pm",
+      "status": "delivered"
+    },
+    {
+      "id": "ec58",
+      "productId": "6",
+      "productName": "Asus Laptop",
+      "productImage": "https://www.asus.com/media/Odin/Websites/global/ProductLine/20200824120814.jpg",
+      "productRating": 4.1,
+      "productQuantity": 4,
+      "totalPrice": 138796,
+      "customer": {
+        "name": "Sushma",
+        "email": "Sushma@gmail.com",
+        "phone": "98765432",
+        "address": "Bengaluru"
+      },
+      "date": "16/3/2026, 8:51:50 pm",
+      "status": "placed"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

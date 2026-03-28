@@ -1,0 +1,33 @@
+*{
+  padding: 0;margin: 0;
+}
+
+.success{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  margin-top: 50px;
+}
+.success video{
+  border-radius: 50%;
+  margin: 20px;
+}
+
+.success button{
+  padding: 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: orange;
+  margin-bottom: 5px;
+  font-weight: bolder;
+  transition: all 0.3s;
+}
+
+.success button:hover{
+  background-color: black;
+  color: orange;
+  font-weight: bolder;
+  
+}
+

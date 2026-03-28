@@ -1,0 +1,33 @@
+*{
+  padding: 0;margin: 0;
+}
+.nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  
+}
+
+.nav ol{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 30%;
+  font-weight: bolder;
+  font-size: 16px;
+  list-style: none;
+  text-decoration: none;
+}
+.nav li:hover{
+ color: orange;
+}
+.link{
+text-decoration: none;
+  color: white;
+}
